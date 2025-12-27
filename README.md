@@ -1,57 +1,52 @@
+ 
+# Hi there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
 
-<h2 align="center">
-  Hi there! 👋 I'm Aya Medhat
-  <br>
-  <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="300">
-</h2>
+I´m Aya Medhat, Information Systems & Administrative Science graduate  
+💻 Full Stack Web Developer | 🌐 Frontend & Backend | 🎨 UX/UI Enthusiast | 🚀 Always Learning  
 
-<h3 align="center">Full Stack Web Developer | Front-End & Back-End Enthusiast</h3>
+## 🚀💻 Technologies & Tools
 
----
+  ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5)
+  ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript)
+  ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react)
+  ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js)
+  ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express)
+  ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb)
+  ![MySQL](https://img.shields.io/badge/MySQL-00758F?style=flat-square&logo=mysql)
+  ![Git](https://img.shields.io/badge/Git-black?style=flat-square&logo=git)
+  ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)
+  ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code)
+  ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma)
+  ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap)
+  ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwind-css)
 
-## 🛠 Technologies & Tools
+## 🎯 About Me
 
-<p align="center">
-  <!-- Front-End -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jquery/jquery-original.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-plain.svg" width="40" height="40"/>
-</p>
+- 💻 I develop responsive and interactive web applications  
+- 🎨 Passionate about user experience (UX) and design  
+- 🤝 Team player, love collaborating on projects  
+- 🚀 Continuously improving my programming skills  
 
-<p align="center">
-  <!-- Back-End -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="40" height="40"/>
-</p>
+## 🛠️ Projects
 
----
+Here are some of my projects:  
 
-## 👩‍💻 About Me
-- Passionate Full Stack Web Developer building responsive and modern web apps  
-- Experienced with Front-End frameworks and Back-End technologies  
-- Always eager to learn and collaborate on real-world projects  
-- Motto: "Learn, Build, Share"  
+- **Portfolio Website** – Personal website showcasing my work and skills  
+- **E-commerce App** – Full-stack online store with React, Node.js, and MongoDB  
+- **Task Manager** – CRUD application to manage daily tasks, responsive and mobile-friendly  
+- **Blog Platform** – Content management system with user authentication and commenting  
 
----
 
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&hide_border=true&theme=radical" width="45%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&theme=radical&hide_border=true" width="45%" />
-</p>
 
----
+## 📈 GitHub Stats
 
-## 📫 Connect with Me
-<p align="center">
-  <a href="https://www.linkedin.com/in/your-linkedin/"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/your-username"><img 
+![Aya's GitHub stats](https://github-readme-stats.vercel.app/api?username=your-github-username&show_icons=true&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=your-github-username&layout=compact&theme=radical)
+
+## 📫 Contact Me
+
+- ✉️ Email: aya.medhat@example.com  
+- 🌐 LinkedIn: [linkedin.com/in/aya-medhat](https://linkedin.com/in/aya-medhat)  
+- 🐦 Twitter: [@AyaMedhat](https://twitter.com/AyaMedhat)  
+- 💬 Discord: Aya#1234
